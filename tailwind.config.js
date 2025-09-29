@@ -10,7 +10,11 @@ module.exports = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        "main-color": "#ddd6cb",
       },
+      zIndex:{
+        "-1":"-1"
+      }
     },
   },
   plugins: [],

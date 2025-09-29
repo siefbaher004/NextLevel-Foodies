@@ -1,0 +1,29 @@
+.logo {
+  @apply flex justify-center items-center gap-8 tracking-widest uppercase text-3xl;
+}
+
+.logo Img {
+  @apply size-20 object-contain drop-shadow-lg;
+}
+
+.mainHeaderNav {
+  @apply flex justify-evenly items-center text-main-color gap-8 font-bold text-xl;
+}
+
+.mainHeaderItems:hover{
+  background: linear-gradient(90deg, #ff8a05, #f9b331);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 18px rgba(248, 190, 42, 0.8);
+}
+
+
+/* Main header background */
+.mainHeaderBackground{
+  @apply absolute w-full h-80 top-0 left-0 -z-1
+}
+
+.mainHeaderBackgroundSVG{
+  @apply block h-auto w-full
+}
